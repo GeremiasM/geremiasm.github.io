@@ -170,7 +170,7 @@
       gap: 0.5rem;
       border: 1px solid transparent;
       transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
-      white-space: nowrap;
+      white-space: normal;
     }
 
     .btn [data-lucide] {
@@ -317,97 +317,12 @@
       border-top: 1px solid var(--line);
     }
 
-    .section-kicker {
-      font-family: var(--mono);
-      font-size: 0.69rem;
-      text-transform: uppercase;
-      color: var(--accent);
-    }
-
     .section-title {
       margin-top: 0.7rem;
       font-size: clamp(1.45rem, 2.8vw, 2.05rem);
       line-height: 1.25;
       font-weight: 700;
       max-width: 26ch;
-    }
-
-    .section-copy {
-      margin-top: 0.8rem;
-      color: var(--muted);
-      line-height: 1.75;
-      max-width: 74ch;
-    }
-
-    .services-grid {
-      margin-top: 1.4rem;
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 0.85rem;
-    }
-
-    .service-card {
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      background: var(--surface);
-      padding: 1rem;
-      min-height: 190px;
-    }
-
-    .service-card [data-lucide] {
-      width: 18px;
-      height: 18px;
-      color: var(--primary);
-      margin-bottom: 0.65rem;
-    }
-
-    .service-card h3 {
-      font-size: 1rem;
-      line-height: 1.35;
-    }
-
-    .service-card p {
-      margin-top: 0.6rem;
-      color: var(--muted);
-      line-height: 1.68;
-      font-size: 0.93rem;
-    }
-
-    .results-grid {
-      margin-top: 1.4rem;
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 0.85rem;
-    }
-
-    .result-card {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 1rem;
-      min-height: 170px;
-    }
-
-    .result-head {
-      font-size: 1.55rem;
-      font-weight: 800;
-      color: var(--primary);
-      line-height: 1.2;
-    }
-
-    .result-title {
-      margin-top: 0.5rem;
-      font-size: 0.95rem;
-      font-weight: 700;
-      line-height: 1.4;
-      color: var(--text);
-    }
-
-    .result-desc {
-      margin-top: 0.5rem;
-      color: var(--muted);
-      line-height: 1.62;
-      font-size: 0.88rem;
     }
 
     .experience-grid {
@@ -436,7 +351,7 @@
       font-size: 0.76rem;
       color: var(--muted);
       margin-top: 0.2rem;
-      white-space: nowrap;
+      white-space: normal;
     }
 
     .exp-list {
@@ -524,7 +439,7 @@
       background: var(--surface-soft);
       font-size: 0.74rem;
       color: #334155;
-      white-space: nowrap;
+      white-space: normal;
     }
 
     .fit-list {
@@ -645,8 +560,6 @@
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
-      .services-grid,
-      .results-grid,
       .stack-layout {
         grid-template-columns: 1fr;
       }
@@ -691,7 +604,7 @@
     <div class="topbar-inner">
       <div class="brand">
         <p class="brand-name">Geremias Marquez Matias</p>
-        <p class="brand-status fade" data-i18n="topStatus">Senior Mobile Developer · Full-Stack Engineer</p>
+        <p class="brand-status fade" data-i18n="topStatus">Senior Mobile Developer · Ionic · Android</p>
       </div>
       <div class="lang-toggle" role="group" aria-label="Language / Idioma">
         <button class="lang-btn active" id="btn-en" onclick="setLang('en')">EN</button>
@@ -706,9 +619,9 @@
         <p class="eyebrow fade" data-i18n="heroEyebrow">Professional summary</p>
         <h1>Geremias Marquez Matias</h1>
         <p class="hero-role fade" data-i18n="heroRole">Senior Mobile Developer | iOS and Android</p>
-        <p class="hero-lead fade" data-i18n="heroLead">I have developed mobile and web applications since 2012. I have published more than 40 apps on the App Store and Google Play using Ionic, Angular and Capacitor. I also build REST APIs with Laravel and automate workflows on AWS.</p>
+        <p class="hero-lead fade" data-i18n="heroLead">I build cross-platform apps with Ionic and Angular and native Android apps with Java and Kotlin. I have published over 40 apps and serve as technical lead for three education systems in Quintana Roo.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="mailto:geremias.marquez@fersatechnologies.com">
+          <a class="btn btn-primary" href="mailto:developermatias1@gmail.com">
             <i data-lucide="mail"></i>
             <span class="fade" data-i18n="ctaPrimary">Contact me</span>
           </a>
@@ -724,15 +637,15 @@
         <ul class="hero-trust">
           <li>
             <i data-lucide="globe"></i>
-            <span class="fade" data-i18n="trust1">Bilingual delivery: English and Spanish</span>
+            <span class="fade" data-i18n="trust1">Spanish and basic English</span>
           </li>
           <li>
             <i data-lucide="clock"></i>
-            <span class="fade" data-i18n="trust2">Mexico and U.S. time-zone coverage</span>
+            <span class="fade" data-i18n="trust2">Chetumal, Quintana Roo, Mexico</span>
           </li>
           <li>
             <i data-lucide="shield"></i>
-            <span class="fade" data-i18n="trust3">Selective client load for focused execution</span>
+            <span class="fade" data-i18n="trust3">Cross-platform mobile development</span>
           </li>
         </ul>
       </div>
@@ -741,12 +654,12 @@
         <img src="https://images.pexels.com/photos/16129724/pexels-photo-16129724.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1400" alt="Developer workstation with coding screens" data-i18n-attr="alt:heroImageAlt">
         <div class="visual-badges">
           <div class="visual-badge">
-            <strong class="fade" data-i18n="badge1Title">Executive-level communication</strong>
-            <span class="fade" data-i18n="badge1Sub">Technical depth without business ambiguity</span>
+            <strong class="fade" data-i18n="badge1Title">iOS and Android</strong>
+            <span class="fade" data-i18n="badge1Sub">Ionic, Angular, TypeScript and Capacitor</span>
           </div>
           <div class="visual-badge">
-            <strong class="fade" data-i18n="badge2Title">Hands-on architecture and delivery</strong>
-            <span class="fade" data-i18n="badge2Sub">From product strategy to production releases</span>
+            <strong class="fade" data-i18n="badge2Title">Mobile app releases</strong>
+            <span class="fade" data-i18n="badge2Sub">App Store and Google Play</span>
           </div>
         </div>
       </div>
@@ -754,8 +667,8 @@
 
     <div class="metrics">
       <article class="metric-card">
-        <p class="metric-value">12+</p>
-        <p class="metric-label fade" data-i18n="metric1Label">Years shipping systems in production</p>
+        <p class="metric-value">10,000</p>
+        <p class="metric-label fade" data-i18n="metric1Label">Antiextorsion installs before removal</p>
       </article>
       <article class="metric-card">
         <p class="metric-value">40+</p>
@@ -766,8 +679,8 @@
         <p class="metric-label fade" data-i18n="metric3Label">Store approval track record across release cycles</p>
       </article>
       <article class="metric-card">
-        <p class="metric-value">60%+</p>
-        <p class="metric-label fade" data-i18n="metric4Label">Recruiter workload reduction through automation</p>
+        <p class="metric-value">5,000</p>
+        <p class="metric-label fade" data-i18n="metric4Label">Peak concurrent users on Padres en Línea during enrollment</p>
       </article>
     </div>
 
@@ -779,68 +692,65 @@
           <p class="exp-company">Fersatechnologies</p>
         </div>
         <p class="exp-period fade" data-i18n="currentPeriod">January 2019 – Present</p>
-      </article>
-      <div class="experience-grid">
-        <div>
-          <h3 class="exp-role fade" data-i18n="expRole">Selected mobile and full-stack projects</h3>
-          <p class="exp-company fade" data-i18n="expCompany">Career highlights across projects in Mexico</p>
-        </div>
-        <p class="exp-period fade" data-i18n="expPeriod">2012 — Present</p>
         <ul class="exp-list">
-          <li><i data-lucide="check"></i><span class="fade" data-i18n="b3">Published and maintained more than 40 hybrid iOS and Android apps using Ionic, Angular, and Capacitor with near-100% store approvals.</span></li>
-          <li><i data-lucide="check"></i><span class="fade" data-i18n="b4">Implemented native in-app purchases, subscription validation, and sandbox testing flows for both Apple and Google ecosystems.</span></li>
-          <li><i data-lucide="check"></i><span class="fade" data-i18n="b1">Designed and delivered high-demand Laravel portals supporting thousands of concurrent users with optimized PostgreSQL and MySQL workloads.</span></li>
-          <li><i data-lucide="check"></i><span class="fade" data-i18n="b2">Built end-to-end recruiting automation on Amazon Connect with Lambda orchestration, reducing manual workload by more than 60%.</span></li>
-          <li><i data-lucide="check"></i><span class="fade" data-i18n="b5">Engineered OCR and document-processing pipelines on AWS for identity and form validation workflows at scale.</span></li>
-          <li><i data-lucide="check"></i><span class="fade" data-i18n="b6">Integrated omnichannel messaging with Twilio, SparkPost, and LabsMobile, processing high-volume monthly notifications.</span></li>
+          <li><i data-lucide="check"></i><span class="fade" data-i18n="b3">Published and maintained over 40 iOS and Android apps built with Ionic, Angular, TypeScript and Capacitor.</span></li>
+          <li><i data-lucide="check"></i><span class="fade" data-i18n="b6">Managed releases in Google Play Console and App Store Connect with a store approval rate close to 100%.</span></li>
+          <li><i data-lucide="check"></i><span class="fade" data-i18n="b4">Implemented native in-app purchases and subscription validation. Tested purchase flows in Apple and Google sandbox environments.</span></li>
+          <li><i data-lucide="check"></i><span class="fade" data-i18n="b5">Developed mobile apps for retail and operations, including geolocation features.</span></li>
         </ul>
-      </div>
+      </article>
+      <article class="experience-grid">
+        <div>
+          <h3 class="exp-role fade" data-i18n="seq">Software Developer</h3>
+          <p class="exp-company">Secretaría de Educación de Quintana Roo</p>
+        </div>
+        <p class="exp-period fade" data-i18n="since">February 2016 – Present</p>
+        <ul class="exp-list">
+          <li><i data-lucide="check"></i><span class="fade" data-i18n="lead">Lead technical development of Padres en Línea, which averages 1,000 daily users and serves up to 5,000 concurrent users during school enrollment.</span></li>
+          <li><i data-lucide="check"></i><span class="fade" data-i18n="credentials">Lead all development of the Sistema de Certificación y Titulación Electrónica, which issues diplomas and certificates for secondary schools and higher education institutions across Quintana Roo.</span></li>
+          <li><i data-lucide="check"></i><span class="fade" data-i18n="scholarships">Serve as technical lead for the state school scholarship system.</span></li>
+          <li><i data-lucide="check"></i><span class="fade" data-i18n="qr">Built an Android app in Kotlin in 2026 to record attendance by scanning QR codes.</span></li>
+          <li><i data-lucide="check"></i><span class="fade" data-i18n="inbox">Built an internal Android app for the public feedback portal.</span></li>
+          <li><i data-lucide="check"></i><span class="fade" data-i18n="web">Manage the school calendar portal and contribute to enrollment and human resources systems.</span></li>
+        </ul>
+      </article>
+      <article class="experience-grid">
+        <div>
+          <h3 class="exp-role fade" data-i18n="native">Android and Web Developer</h3>
+          <p class="exp-company">Punto Singular</p>
+        </div>
+        <p class="exp-period">2018 – 2019</p>
+        <ul class="exp-list">
+          <li><i data-lucide="check"></i><span class="fade" data-i18n="comic">Built Akaya Media, a native Android comic reader, and developed web applications with CakePHP.</span></li>
+        </ul>
+      </article>
+      <article class="experience-grid">
+        <div>
+          <h3 class="exp-role fade" data-i18n="early">Software Developer · Professional residency</h3>
+          <p class="exp-company">Instituto Tecnológico de Chetumal</p>
+        </div>
+        <p class="exp-period fade" data-i18n="dates">August – December 2013</p>
+        <ul class="exp-list">
+          <li><i data-lucide="check"></i><span class="fade" data-i18n="study">Designed a MySQL database and built collaborative learning software using HTML5 WebSockets and JSP.</span></li>
+        </ul>
+      </article>
     </section>
 
     <section>
-      <p class="section-kicker fade" data-i18n="servicesKicker">What I deliver</p>
-      <h2 class="section-title fade" data-i18n="servicesTitle">Senior execution for products that directly impact revenue, operations, and growth.</h2>
-      <p class="section-copy fade" data-i18n="servicesDesc">I collaborate with founders, directors, and product leads who need practical engineering leadership, not over-engineered complexity. The focus is simple: faster delivery, stable systems, and clear business outcomes.</p>
-      <div class="services-grid">
-        <article class="service-card">
-          <i data-lucide="briefcase"></i>
-          <h3 class="fade" data-i18n="svc1Title">Web platforms with enterprise reliability</h3>
-          <p class="fade" data-i18n="svc1Desc">Architecture and implementation of backend services, secure APIs, and operational dashboards with zero-downtime deployment pipelines.</p>
-        </article>
-        <article class="service-card">
-          <i data-lucide="smartphone"></i>
-          <h3 class="fade" data-i18n="svc2Title">Mobile products built for retention</h3>
-          <p class="fade" data-i18n="svc2Desc">Cross-platform iOS and Android delivery with high store compliance, reliable release management, and performance-focused implementation.</p>
-        </article>
-        <article class="service-card">
-          <i data-lucide="cloud"></i>
-          <h3 class="fade" data-i18n="svc3Title">Cloud automation and process orchestration</h3>
-          <p class="fade" data-i18n="svc3Desc">Automated workflows using AWS and communication platforms to remove manual bottlenecks and increase team throughput.</p>
-        </article>
+      <h2 class="section-title fade" data-i18n="projects">Independent apps and teaching</h2>
+      <p class="exp-company fade" data-i18n="published">I developed three Android apps in Java and Kotlin available on Google Play.</p>
+      <div class="hero-actions">
+        <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.matias.venti">Venti Eye Care &amp; Vision Health</a>
+        <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.matias.venti.pro">Venti Pro</a>
+        <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.matias.pomodoro">Pomodoro Timer Focus and Stats</a>
       </div>
-    </section>
-
-    <section>
-      <p class="section-kicker fade" data-i18n="resultsKicker">Business impact</p>
-      <h2 class="section-title fade" data-i18n="resultsTitle">Documented outcomes from production environments.</h2>
-      <p class="section-copy fade" data-i18n="resultsDesc">These are not prototypes. Each result comes from systems that needed to perform under real user volume and operational pressure.</p>
-      <div class="results-grid">
-        <article class="result-card">
-          <p class="result-head">60%+</p>
-          <p class="result-title fade" data-i18n="result1Title">Reduction in manual recruiting operations</p>
-          <p class="result-desc fade" data-i18n="result1Desc">Automated contact-center flows with Amazon Connect, Lambda, voice, SMS, and WhatsApp integrations.</p>
-        </article>
-        <article class="result-card">
-          <p class="result-head">40+</p>
-          <p class="result-title fade" data-i18n="result2Title">Published mobile applications</p>
-          <p class="result-desc fade" data-i18n="result2Desc">Shipped apps across retail, operations, geolocation, and in-app purchases with long-term maintenance continuity.</p>
-        </article>
-        <article class="result-card">
-          <p class="result-head">24/7</p>
-          <p class="result-title fade" data-i18n="result3Title">Production reliability standards</p>
-          <p class="result-desc fade" data-i18n="result3Desc">High-demand web platforms designed for uptime, resilient database flows, and predictable release cadence.</p>
-        </article>
-      </div>
+      <p class="exp-company fade" data-i18n="app">I launched Antiextorsion in March 2015. It reached 10,000 installs before its removal from Google Play.</p>
+      <p class="exp-company fade" data-i18n="teach">Taught two Android development courses in Quintana Roo for the education department’s systems team (March 2017) and the digital government office (September–October 2017).</p>
+      <h3 class="exp-role fade" data-i18n="other">Backend and automation projects</h3>
+        <ul class="exp-list">
+          <li><i data-lucide="check"></i><span class="fade" data-i18n="b1">Built Laravel portals for thousands of concurrent users and optimized PostgreSQL and MySQL workloads.</span></li>
+          <li><i data-lucide="check"></i><span class="fade" data-i18n="b2">Automated recruiting workflows with Amazon Connect and AWS Lambda, reducing manual work by over 60%.</span></li>
+        </ul>
     </section>
 
     <section>
@@ -848,6 +758,29 @@
       <div class="stack-layout">
         <article class="stack-panel">
           <p class="panel-title"><i data-lucide="layers"></i><span class="fade" data-i18n="stackPanelTitle">Core stack</span></p>
+          <div class="stack-group">
+            <p class="stack-label fade" data-i18n="sg2">Frontend and mobile</p>
+            <div class="tags">
+              <span class="tag">iOS</span>
+              <span class="tag">Android</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Angular</span>
+              <span class="tag">Vue.js</span>
+              <span class="tag">Ionic + Capacitor</span>
+              <span class="tag">React Native</span>
+              <span class="tag">Kotlin</span>
+              <span class="tag">Java</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <p class="stack-label fade" data-i18n="tools">Tools and methods</p>
+            <div class="tags">
+              <span class="tag">Git</span>
+              <span class="tag">Scrum</span>
+              <span class="tag">Google Play Console</span>
+              <span class="tag">App Store Connect</span>
+            </div>
+          </div>
           <div class="stack-group">
             <p class="stack-label fade" data-i18n="sg1">Backend</p>
             <div class="tags">
@@ -860,23 +793,12 @@
             </div>
           </div>
           <div class="stack-group">
-            <p class="stack-label fade" data-i18n="sg2">Frontend and mobile</p>
-            <div class="tags">
-              <span class="tag">TypeScript</span>
-              <span class="tag">Angular</span>
-              <span class="tag">Vue.js</span>
-              <span class="tag">Ionic + Capacitor</span>
-              <span class="tag">React Native</span>
-              <span class="tag">Kotlin</span>
-            </div>
-          </div>
-          <div class="stack-group">
             <p class="stack-label fade" data-i18n="sg3">Cloud and data</p>
             <div class="tags">
               <span class="tag">AWS Lambda</span>
               <span class="tag">Amazon Connect</span>
               <span class="tag">Firebase</span>
-              <span class="tag">GCP</span>
+              <span class="tag">Google Cloud (GCP)</span>
               <span class="tag">MySQL</span>
               <span class="tag">PostgreSQL</span>
               <span class="tag">Twilio</span>
@@ -886,11 +808,11 @@
         </article>
 
         <article class="fit-panel">
-          <p class="panel-title"><i data-lucide="target"></i><span class="fade" data-i18n="fitTitle">Best-fit engagements</span></p>
+          <p class="panel-title"><i data-lucide="target"></i><span class="fade" data-i18n="fitTitle">Mobile development</span></p>
           <ul class="fit-list">
-            <li><i data-lucide="check"></i><span class="fade" data-i18n="fit1">Teams with active products where reliability and release quality are non-negotiable.</span></li>
-            <li><i data-lucide="check"></i><span class="fade" data-i18n="fit2">Organizations that need senior execution without hand-holding and without delivery chaos.</span></li>
-            <li><i data-lucide="check"></i><span class="fade" data-i18n="fit3">Projects requiring direct communication with stakeholders and clear technical accountability.</span></li>
+            <li><i data-lucide="check"></i><span class="fade" data-i18n="fit1">Implemented push notifications, GPS, maps, biometrics and offline storage with SQLite.</span></li>
+            <li><i data-lucide="check"></i><span class="fade" data-i18n="fit2">Configured Firebase Crashlytics, Analytics and Cloud Messaging (FCM).</span></li>
+            <li><i data-lucide="check"></i><span class="fade" data-i18n="fit3">Sign Android apps with Android Studio and iOS apps with Xcode.</span></li>
           </ul>
         </article>
       </div>
@@ -908,13 +830,13 @@
 
     <div class="contact-band">
       <div>
-        <h2 class="contact-title fade" data-i18n="contactTitle">Need a senior engineer who can execute fast and communicate clearly with leadership?</h2>
-        <p class="contact-copy fade" data-i18n="contactCopy">I work with a limited number of clients to keep delivery quality high. If your product has real users and zero margin for unstable releases, let's discuss scope, constraints, and expected outcomes.</p>
+        <h2 class="contact-title fade" data-i18n="contactTitle">Contact</h2>
+        <p class="contact-copy fade" data-i18n="contactCopy">I am available for remote Senior Mobile Developer roles in Mexico and the United States.</p>
       </div>
       <div class="contact-links">
-        <a class="contact-link" href="mailto:geremias.marquez@fersatechnologies.com">
+        <a class="contact-link" href="mailto:developermatias1@gmail.com">
           <i data-lucide="mail"></i>
-          <span>geremias.marquez@fersatechnologies.com</span>
+          <span>developermatias1@gmail.com</span>
         </a>
         <a class="contact-link" href="https://github.com/geremiasm" target="_blank" rel="noreferrer">
           <i data-lucide="github"></i>
@@ -939,139 +861,137 @@
 
   <script>
     const T = {
-      en: {
-        topStatus: "Senior Mobile Developer · Full-Stack Engineer",
-        heroEyebrow: "Professional summary",
-        heroRole: "Senior Mobile Developer | iOS and Android",
-        heroLead: "I have developed mobile and web applications since 2012. I have published more than 40 apps on the App Store and Google Play using Ionic, Angular and Capacitor. I also build REST APIs with Laravel and automate workflows on AWS.",
-        ctaPrimary: "Contact me",
-        ctaSecondary: "Download CV (DOCX)",
-        expTitle: "Professional experience",
-        currentRole: "Senior Mobile Developer",
-        currentPeriod: "January 2019 – Present",
-        expRole: "Selected mobile and full-stack projects",
-        expCompany: "Career highlights across projects in Mexico",
-        stackTitle: "Technical skills",
-        education: "Education",
-        degree: "Bachelor’s degree in Informatics (Licenciatura en Informática)",
-        cvFile: "Geremias-Marquez-Matias-en.docx",
-        pdfFile: "Geremias-Marquez-Matias-en.pdf",
-        pdfLabel: "Download CV (PDF)",
-        trust1: "Bilingual delivery: English and Spanish",
-        trust2: "Mexico and U.S. time-zone coverage",
-        trust3: "Selective client load for focused execution",
-        heroImageAlt: "Developer workstation with coding screens",
-        badge1Title: "Executive-level communication",
-        badge1Sub: "Technical depth without business ambiguity",
-        badge2Title: "Hands-on architecture and delivery",
-        badge2Sub: "From product strategy to production releases",
-        metric1Label: "Years shipping systems in production",
-        metric2Label: "Mobile apps published on App Store and Google Play",
-        metric3Label: "Store approval track record across release cycles",
-        metric4Label: "Recruiter workload reduction through automation",
-        servicesKicker: "What I deliver",
-        servicesTitle: "Senior execution for products that directly impact revenue, operations, and growth.",
-        servicesDesc: "I collaborate with founders, directors, and product leads who need practical engineering leadership, not over-engineered complexity. The focus is simple: faster delivery, stable systems, and clear business outcomes.",
-        svc1Title: "Web platforms with enterprise reliability",
-        svc1Desc: "Architecture and implementation of backend services, secure APIs, and operational dashboards with zero-downtime deployment pipelines.",
-        svc2Title: "Mobile products built for retention",
-        svc2Desc: "Cross-platform iOS and Android delivery with high store compliance, reliable release management, and performance-focused implementation.",
-        svc3Title: "Cloud automation and process orchestration",
-        svc3Desc: "Automated workflows using AWS and communication platforms to remove manual bottlenecks and increase team throughput.",
-        resultsKicker: "Business impact",
-        resultsTitle: "Documented outcomes from production environments.",
-        resultsDesc: "These are not prototypes. Each result comes from systems that needed to perform under real user volume and operational pressure.",
-        result1Title: "Reduction in manual recruiting operations",
-        result1Desc: "Automated contact-center flows with Amazon Connect, Lambda, voice, SMS, and WhatsApp integrations.",
-        result2Title: "Published mobile applications",
-        result2Desc: "Shipped apps across retail, operations, geolocation, and in-app purchases with long-term maintenance continuity.",
-        result3Title: "Production reliability standards",
-        result3Desc: "High-demand web platforms designed for uptime, resilient database flows, and predictable release cadence.",
-        expPeriod: "2012 — Present",
-        b1: "Designed and delivered high-demand Laravel portals supporting thousands of concurrent users with optimized PostgreSQL and MySQL workloads.",
-        b2: "Built end-to-end recruiting automation on Amazon Connect with Lambda orchestration, reducing manual workload by more than 60%.",
-        b3: "Published and maintained more than 40 hybrid iOS and Android apps using Ionic, Angular, and Capacitor with near-100% store approvals.",
-        b4: "Implemented native in-app purchases, subscription validation, and sandbox testing flows for both Apple and Google ecosystems.",
-        b5: "Engineered OCR and document-processing pipelines on AWS for identity and form validation workflows at scale.",
-        b6: "Integrated omnichannel messaging with Twilio, SparkPost, and LabsMobile, processing high-volume monthly notifications.",
-        stackPanelTitle: "Core stack",
-        sg1: "Backend",
-        sg2: "Frontend and mobile",
-        sg3: "Cloud and data",
-        fitTitle: "Best-fit engagements",
-        fit1: "Teams with active products where reliability and release quality are non-negotiable.",
-        fit2: "Organizations that need senior execution without hand-holding and without delivery chaos.",
-        fit3: "Projects requiring direct communication with stakeholders and clear technical accountability.",
-        contactTitle: "Need a senior engineer who can execute fast and communicate clearly with leadership?",
-        contactCopy: "I work with a limited number of clients to keep delivery quality high. If your product has real users and zero margin for unstable releases, let's discuss scope, constraints, and expected outcomes.",
-        footerRemote: "Open to remote opportunities in Mexico and the United States"
+      "en": {
+        "topStatus": "Senior Mobile Developer · Ionic · Android",
+        "heroEyebrow": "Professional summary",
+        "heroRole": "Senior Mobile Developer | iOS and Android",
+        "heroLead": "I build cross-platform apps with Ionic and Angular and native Android apps with Java and Kotlin. I have published over 40 apps and serve as technical lead for three education systems in Quintana Roo.",
+        "ctaPrimary": "Contact me",
+        "ctaSecondary": "Download CV (DOCX)",
+        "expTitle": "Professional experience",
+        "currentRole": "Senior Mobile Developer",
+        "currentPeriod": "January 2019 – Present",
+        "stackTitle": "Technical skills",
+        "education": "Education",
+        "degree": "Bachelor’s degree in Informatics (Licenciatura en Informática)",
+        "cvFile": "Geremias-Marquez-Matias-en.docx",
+        "pdfFile": "Geremias-Marquez-Matias-en.pdf",
+        "pdfLabel": "Download CV (PDF)",
+        "trust1": "Spanish and basic English",
+        "trust2": "Chetumal, Quintana Roo, Mexico",
+        "trust3": "Cross-platform mobile development",
+        "heroImageAlt": "Developer workstation with coding screens",
+        "badge1Title": "iOS and Android",
+        "badge1Sub": "Ionic, Angular, TypeScript and Capacitor",
+        "badge2Title": "Mobile app releases",
+        "badge2Sub": "App Store and Google Play",
+        "metric1Label": "Antiextorsion installs before removal",
+        "metric2Label": "Mobile apps published on App Store and Google Play",
+        "metric3Label": "Store approval track record across release cycles",
+        "metric4Label": "Peak concurrent users on Padres en Línea during enrollment",
+        "b1": "Built Laravel portals for thousands of concurrent users and optimized PostgreSQL and MySQL workloads.",
+        "b2": "Automated recruiting workflows with Amazon Connect and AWS Lambda, reducing manual work by over 60%.",
+        "b3": "Published and maintained over 40 iOS and Android apps built with Ionic, Angular, TypeScript and Capacitor.",
+        "b4": "Implemented native in-app purchases and subscription validation. Tested purchase flows in Apple and Google sandbox environments.",
+        "b5": "Developed mobile apps for retail and operations, including geolocation features.",
+        "b6": "Managed releases in Google Play Console and App Store Connect with a store approval rate close to 100%.",
+        "stackPanelTitle": "Core stack",
+        "sg1": "Backend",
+        "sg2": "Frontend and mobile",
+        "sg3": "Cloud and data",
+        "fitTitle": "Mobile development",
+        "fit1": "Implemented push notifications, GPS, maps, biometrics and offline storage with SQLite.",
+        "fit2": "Configured Firebase Crashlytics, Analytics and Cloud Messaging (FCM).",
+        "fit3": "Sign Android apps with Android Studio and iOS apps with Xcode.",
+        "contactTitle": "Contact",
+        "contactCopy": "I am available for remote Senior Mobile Developer roles in Mexico and the United States.",
+        "footerRemote": "Open to remote opportunities in Mexico and the United States",
+        "seq": "Software Developer",
+        "since": "February 2016 – Present",
+        "qr": "Built an Android app in Kotlin in 2026 to record attendance by scanning QR codes.",
+        "web": "Manage the school calendar portal and contribute to enrollment and human resources systems.",
+        "inbox": "Built an internal Android app for the public feedback portal.",
+        "native": "Android and Web Developer",
+        "projects": "Independent apps and teaching",
+        "app": "I launched Antiextorsion in March 2015. It reached 10,000 installs before its removal from Google Play.",
+        "teach": "Taught two Android development courses in Quintana Roo for the education department’s systems team (March 2017) and the digital government office (September–October 2017).",
+        "tools": "Tools and methods",
+        "early": "Software Developer · Professional residency",
+        "dates": "August – December 2013",
+        "study": "Designed a MySQL database and built collaborative learning software using HTML5 WebSockets and JSP.",
+        "other": "Backend and automation projects",
+        "languages": "Languages  |  Spanish and basic English",
+        "lead": "Lead technical development of Padres en Línea, which averages 1,000 daily users and serves up to 5,000 concurrent users during school enrollment.",
+        "comic": "Built Akaya Media, a native Android comic reader, and developed web applications with CakePHP.",
+        "published": "I developed three Android apps in Java and Kotlin available on Google Play.",
+        "credentials": "Lead all development of the Sistema de Certificación y Titulación Electrónica, which issues diplomas and certificates for secondary schools and higher education institutions across Quintana Roo.",
+        "scholarships": "Serve as technical lead for the state school scholarship system."
       },
-      es: {
-        topStatus: "Programador sénior de aplicaciones móviles · Desarrollador full-stack",
-        heroEyebrow: "Perfil profesional",
-        heroRole: "Programador sénior de aplicaciones móviles | iOS y Android",
-        heroLead: "Desarrollo aplicaciones móviles y web desde 2012. He publicado más de 40 aplicaciones en App Store y Google Play con Ionic, Angular y Capacitor. También desarrollo API REST con Laravel y automatizo procesos en AWS.",
-        ctaPrimary: "Contactar",
-        ctaSecondary: "Descargar CV (DOCX)",
-        expTitle: "Experiencia profesional",
-        currentRole: "Programador sénior de aplicaciones móviles",
-        currentPeriod: "Enero de 2019 – Actualidad",
-        expRole: "Proyectos destacados de desarrollo móvil y full-stack",
-        expCompany: "Logros de mi trayectoria en proyectos en México",
-        stackTitle: "Habilidades técnicas",
-        education: "Formación académica",
-        degree: "Licenciatura en Informática",
-        cvFile: "Geremias-Marquez-Matias-es.docx",
-        pdfFile: "Geremias-Marquez-Matias-es.pdf",
-        pdfLabel: "Descargar CV (PDF)",
-        trust1: "Entrega bilingüe: inglés y español",
-        trust2: "Cobertura horaria México y Estados Unidos",
-        trust3: "Carga selecta de clientes para máxima ejecución",
-        heroImageAlt: "Estación de trabajo de desarrollo con pantallas de código",
-        badge1Title: "Comunicación de nivel ejecutivo",
-        badge1Sub: "Profundidad técnica sin ambigüedad de negocio",
-        badge2Title: "Arquitectura y ejecución práctica",
-        badge2Sub: "De estrategia de producto a versión en producción",
-        metric1Label: "Años entregando sistemas en producción",
-        metric2Label: "Apps móviles publicadas en App Store y Google Play",
-        metric3Label: "Historial de aprobación en tiendas en ciclos de publicación",
-        metric4Label: "Reducción de carga operativa en reclutamiento por automatización",
-        servicesKicker: "Lo que entrego",
-        servicesTitle: "Ejecución senior para productos que impactan ingresos, operación y crecimiento.",
-        servicesDesc: "Colaboro con fundadores, directores y líderes de producto que necesitan liderazgo de ingeniería práctico, no complejidad innecesaria. El enfoque es claro: entregar más rápido, con estabilidad y resultados de negocio visibles.",
-        svc1Title: "Plataformas web con confiabilidad empresarial",
-        svc1Desc: "Arquitectura e implementación de servicios backend, APIs seguras y tableros operativos con pipelines de despliegue sin tiempo de inactividad.",
-        svc2Title: "Productos móviles diseñados para retención",
-        svc2Desc: "Entrega multiplataforma para iOS y Android con alto cumplimiento en tiendas, gestión de versiones confiable e implementación centrada en rendimiento.",
-        svc3Title: "Automatización cloud y orquestación de procesos",
-        svc3Desc: "Flujos automatizados con AWS y plataformas de comunicación para eliminar cuellos de botella manuales y aumentar la capacidad de entrega del equipo.",
-        resultsKicker: "Impacto de negocio",
-        resultsTitle: "Resultados documentados en entornos productivos.",
-        resultsDesc: "No son prototipos. Cada resultado proviene de sistemas que debían rendir con volumen real de usuarios y presión operativa.",
-        result1Title: "Reducción de operación manual en reclutamiento",
-        result1Desc: "Flujos automatizados de contact center con Amazon Connect, Lambda e integraciones de voz, SMS y WhatsApp.",
-        result2Title: "Aplicaciones móviles publicadas",
-        result2Desc: "Apps entregadas para retail, operaciones, geolocalización y compras in-app con continuidad de mantenimiento a largo plazo.",
-        result3Title: "Estándares de confiabilidad en producción",
-        result3Desc: "Plataformas web de alta demanda diseñadas para disponibilidad, bases de datos resilientes y cadencia de publicaciones predecible.",
-        expPeriod: "2012 — Presente",
-        b1: "Diseñé y entregué portales Laravel de alta demanda, soportando miles de usuarios concurrentes con cargas optimizadas en PostgreSQL y MySQL.",
-        b2: "Construí automatización de reclutamiento de extremo a extremo en Amazon Connect con orquestación en Lambda, reduciendo la carga manual en más de 60%.",
-        b3: "Publiqué y mantuve más de 40 apps híbridas para iOS y Android con Ionic, Angular y Capacitor, con aprobación cercana al 100% en tiendas.",
-        b4: "Implementé compras in-app nativas, validación de suscripciones y flujos de pruebas en sandbox para ecosistemas Apple y Google.",
-        b5: "Desarrollé pipelines OCR y de procesamiento documental en AWS para validación de identidad y formularios a escala.",
-        b6: "Integré mensajería omnicanal con Twilio, SparkPost y LabsMobile, procesando notificaciones mensuales de alto volumen.",
-        stackPanelTitle: "Stack principal",
-        sg1: "Backend",
-        sg2: "Frontend y móvil",
-        sg3: "Cloud y datos",
-        fitTitle: "Proyectos ideales",
-        fit1: "Equipos con productos activos donde confiabilidad y calidad de publicación son innegociables.",
-        fit2: "Organizaciones que requieren ejecución senior sin microgestión y sin caos de entrega.",
-        fit3: "Proyectos que exigen comunicación directa con stakeholders y responsabilidad técnica clara.",
-        contactTitle: "¿Buscas un ingeniero senior que ejecute rápido y se comunique con claridad con dirección?",
-        contactCopy: "Trabajo con una cantidad limitada de clientes para mantener un estándar alto de entrega. Si tu producto tiene usuarios reales y no puede permitirse versiones inestables, conversemos sobre alcance, restricciones y resultados esperados.",
-        footerRemote: "Disponible para oportunidades remotas en México y Estados Unidos"
+      "es": {
+        "topStatus": "Desarrollador móvil sénior · Ionic · Android",
+        "heroEyebrow": "Perfil profesional",
+        "heroRole": "Senior Mobile Developer | iOS y Android",
+        "heroLead": "Desarrollo apps multiplataforma con Ionic y Angular y apps nativas para Android con Java y Kotlin. He publicado más de 40 aplicaciones y soy líder técnico de tres sistemas educativos en Quintana Roo.",
+        "ctaPrimary": "Contactar",
+        "ctaSecondary": "Descargar CV (DOCX)",
+        "expTitle": "Experiencia profesional",
+        "currentRole": "Programador sénior de aplicaciones móviles",
+        "currentPeriod": "Enero de 2019 – Actualidad",
+        "stackTitle": "Habilidades técnicas",
+        "education": "Formación académica",
+        "degree": "Licenciatura en Informática",
+        "cvFile": "Geremias-Marquez-Matias-es.docx",
+        "pdfFile": "Geremias-Marquez-Matias-es.pdf",
+        "pdfLabel": "Descargar CV (PDF)",
+        "trust1": "Español e inglés básico",
+        "trust2": "Chetumal, Quintana Roo, México",
+        "trust3": "Desarrollo móvil multiplataforma",
+        "heroImageAlt": "Estación de trabajo de desarrollo con pantallas de código",
+        "badge1Title": "iOS y Android",
+        "badge1Sub": "Ionic, Angular, TypeScript y Capacitor",
+        "badge2Title": "Publicación de aplicaciones",
+        "badge2Sub": "App Store y Google Play",
+        "metric1Label": "Instalaciones de Antiextorsion antes de su retiro",
+        "metric2Label": "Apps móviles publicadas en App Store y Google Play",
+        "metric3Label": "Historial de aprobación en tiendas en ciclos de publicación",
+        "metric4Label": "Usuarios simultáneos en Padres en Línea en picos de inscripción",
+        "b1": "Desarrollé portales con Laravel para miles de usuarios concurrentes y optimicé consultas en PostgreSQL y MySQL.",
+        "b2": "Automaticé procesos de reclutamiento con Amazon Connect y AWS Lambda y reduje el trabajo manual en más del 60 %.",
+        "b3": "Publiqué y mantuve más de 40 aplicaciones para iOS y Android con Ionic, Angular, TypeScript y Capacitor.",
+        "b4": "Implementé compras integradas y validación de suscripciones. Probé los flujos de compra en los entornos sandbox de Apple y Google.",
+        "b5": "Desarrollé aplicaciones móviles para comercio minorista y operaciones, con funciones de geolocalización.",
+        "b6": "Gestioné versiones en Google Play Console y App Store Connect con una tasa de aprobación cercana al 100 %.",
+        "stackPanelTitle": "Stack principal",
+        "sg1": "Backend",
+        "sg2": "Frontend y móvil",
+        "sg3": "Cloud y datos",
+        "fitTitle": "Desarrollo móvil",
+        "fit1": "Implementé notificaciones push, GPS, mapas, biometría y almacenamiento sin conexión con SQLite.",
+        "fit2": "Configuré Firebase Crashlytics, Analytics y Cloud Messaging (FCM).",
+        "fit3": "Firmo aplicaciones Android con Android Studio y aplicaciones iOS con Xcode.",
+        "contactTitle": "Contacto",
+        "contactCopy": "Estoy disponible para puestos remotos de desarrollo móvil sénior en México y Estados Unidos.",
+        "footerRemote": "Disponible para oportunidades remotas en México y Estados Unidos",
+        "seq": "Programador",
+        "since": "Febrero de 2016 – Actualidad",
+        "qr": "Desarrollé una app Android en Kotlin para registrar asistencia mediante códigos QR en 2026.",
+        "web": "Soy responsable del portal de calendario escolar y colaboro en los sistemas de inscripciones y recursos humanos.",
+        "inbox": "Desarrollé una aplicación Android interna para el buzón de atención al público.",
+        "native": "Desarrollador Android y web",
+        "projects": "Aplicaciones propias y docencia",
+        "app": "Publiqué Antiextorsion en marzo de 2015. Alcanzó 10 mil instalaciones antes de su retiro de Google Play.",
+        "teach": "Impartí dos cursos de desarrollo Android en Quintana Roo para el equipo de sistemas de la Secretaría de Educación (marzo de 2017) y la Coordinación General de Gobierno Digital (septiembre y octubre de 2017).",
+        "tools": "Herramientas y metodologías",
+        "early": "Desarrollador de software · Residencia profesional",
+        "dates": "Agosto – diciembre de 2013",
+        "study": "Diseñé una base de datos MySQL y desarrollé software de aprendizaje colaborativo con WebSockets de HTML5 y JSP.",
+        "other": "Proyectos de backend y automatización",
+        "languages": "Idiomas  |  Español e inglés básico",
+        "lead": "Soy líder técnico y responsable de Padres en Línea, con un promedio de 1,000 usuarios diarios y picos de hasta 5,000 usuarios simultáneos durante las inscripciones.",
+        "comic": "Desarrollé Akaya Media, una aplicación nativa de Android para leer cómics, y aplicaciones web con CakePHP.",
+        "published": "Desarrollé tres apps Android con Java y Kotlin disponibles en Google Play.",
+        "credentials": "Dirijo todo el desarrollo del Sistema de Certificación y Titulación Electrónica, que emite títulos y certificados para instituciones de educación media y superior del estado.",
+        "scholarships": "Soy líder técnico y responsable del Sistema Estatal de Becas Escolares."
       }
     };
 
